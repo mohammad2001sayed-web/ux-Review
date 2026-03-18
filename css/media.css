@@ -1,0 +1,45 @@
+@media screen and (max-width: 768px) {
+
+
+
+
+
+    .BRUTAL,.LATEST,.FRESH,.MEET,.BECOME,.footer,.REVIEW{
+        flex-direction: column;
+    }
+    .left,.right,.section-contend{
+        width: 100%;
+    }
+    img{
+        width: 100%;
+        height: auto;
+    }
+    .Edge{
+        flex-direction: column;
+    }
+    .TRENDING{
+        position: static;
+        margin-left: 0;
+    }
+    
+}
+@media screen and (min-width: 1024px) {
+
+
+}
+
+    
+@media screen and (min-width: 1280px) {
+    .navbar .navbox .navbar-img{
+        display: none;
+    }
+    .navbar .navbox .links{
+        display: block;
+    }
+    .navbar .navbox .nav-btn{
+        display: block;
+    }
+}
+@media screen and (min-width: 1536px) {
+    
+}
